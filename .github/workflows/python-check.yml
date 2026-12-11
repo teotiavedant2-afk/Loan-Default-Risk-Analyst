@@ -1,4 +1,4 @@
-name: Python project check
+name: Python project checks
 
 on:
   push:
@@ -16,9 +16,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Install dependencies
+      - name: Install dashboard dependencies
+        run: python -m pip install pandas plotly streamlit
+      - name: Compile both project dashboards
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-      - name: Compile Python files
-        run: python -m compileall -q app.py
+          python -m compileall -q Loan-Default-Risk-Analysis/app.py
+          python -m compileall -q Uber-Trip-Data-Analysis/app.py
