@@ -1,0 +1,151 @@
+LoanID,Age,Income,LoanAmount,CreditScore,MonthsEmployed,InterestRate,LoanTerm,DTIRatio,Education,EmploymentType,LoanPurpose,Default
+L0001,32,33280,30132,586,90,5.49,60,0.15,Doctorate,Unemployed,Other,0
+L0002,49,132266,31034,547,33,23.05,36,0.63,Master,Full-time,Education,1
+L0003,63,127152,10298,768,112,6.15,60,0.41,Doctorate,Unemployed,Business,0
+L0004,47,111138,36434,735,237,13.55,60,0.2,Bachelor,Full-time,Business,0
+L0005,57,71844,13141,601,4,10.28,60,0.63,Doctorate,Full-time,Other,0
+L0006,36,62233,9079,813,24,22.51,36,0.35,Master,Part-time,Debt Consolidation,0
+L0007,26,53171,31392,729,117,8.98,60,0.51,Doctorate,Unemployed,Business,0
+L0008,39,41604,8935,681,156,23.77,60,0.54,Bachelor,Full-time,Debt Consolidation,0
+L0009,65,124361,10926,635,67,14.31,36,0.65,High School,Part-time,Education,0
+L0010,39,23590,33455,630,113,9.84,36,0.51,Master,Self-employed,Home Improvement,0
+L0011,39,141807,14064,796,227,15.86,36,0.1,Bachelor,Self-employed,Education,0
+L0012,65,112575,41356,612,135,18.02,60,0.29,Bachelor,Unemployed,Other,1
+L0013,46,60814,33318,720,112,9.84,36,0.39,High School,Unemployed,Business,0
+L0014,54,90726,49835,814,149,19.91,60,0.42,Master,Full-time,Business,1
+L0015,63,79352,19574,692,136,5.58,60,0.45,High School,Full-time,Debt Consolidation,0
+L0016,33,93753,23215,812,160,16.37,60,0.51,Bachelor,Unemployed,Other,0
+L0017,50,117808,30709,603,35,9.43,60,0.29,Bachelor,Unemployed,Education,0
+L0018,34,110653,23035,626,175,14.94,36,0.5,Bachelor,Unemployed,Other,0
+L0019,60,42729,30649,674,167,5.16,60,0.11,Doctorate,Full-time,Medical,0
+L0020,51,99464,8576,669,137,22.65,60,0.18,Doctorate,Unemployed,Business,1
+L0021,31,122577,43863,782,205,6.74,36,0.66,Master,Self-employed,Other,0
+L0022,55,79011,39823,591,119,16.32,60,0.18,Bachelor,Full-time,Business,0
+L0023,31,51481,7296,764,235,12.59,60,0.16,High School,Unemployed,Home Improvement,0
+L0024,47,68659,36864,608,55,23.25,36,0.11,Doctorate,Full-time,Home Improvement,0
+L0025,62,124979,24734,534,188,13.3,36,0.11,Master,Full-time,Business,0
+L0026,32,132063,35731,538,197,8.42,60,0.54,High School,Part-time,Other,0
+L0027,40,87778,36616,578,14,14.68,36,0.7,High School,Part-time,Other,0
+L0028,33,140915,47672,718,155,23.99,60,0.21,Doctorate,Self-employed,Debt Consolidation,1
+L0029,52,133495,33273,750,108,19.39,60,0.17,Bachelor,Self-employed,Home Improvement,0
+L0030,22,26698,38868,626,113,13.41,36,0.32,Master,Unemployed,Home Improvement,0
+L0031,28,88415,12613,662,63,23.87,60,0.56,Doctorate,Self-employed,Business,1
+L0032,38,136432,30578,587,131,10.84,36,0.29,High School,Self-employed,Business,0
+L0033,46,107234,11241,762,96,11.81,36,0.61,Master,Part-time,Education,1
+L0034,27,28429,37732,579,191,14.07,36,0.52,High School,Full-time,Education,0
+L0035,59,64812,21012,817,68,20.02,60,0.65,Bachelor,Part-time,Home Improvement,0
+L0036,56,60038,33954,631,16,5.84,36,0.4,Bachelor,Unemployed,Medical,0
+L0037,26,75926,26027,577,215,10.71,36,0.29,Master,Full-time,Debt Consolidation,0
+L0038,26,135396,37026,713,98,9.61,60,0.28,Doctorate,Part-time,Home Improvement,0
+L0039,46,95015,19065,538,208,6.26,36,0.52,Doctorate,Unemployed,Home Improvement,0
+L0040,26,93182,32784,726,110,8.81,36,0.44,Doctorate,Unemployed,Home Improvement,1
+L0041,42,131931,44453,705,143,11.38,36,0.58,Doctorate,Unemployed,Medical,0
+L0042,52,70362,19463,573,206,14.45,60,0.33,Bachelor,Self-employed,Other,0
+L0043,44,59692,32370,638,120,7.76,60,0.47,Doctorate,Full-time,Business,0
+L0044,48,73941,31469,640,180,15.23,60,0.44,Doctorate,Full-time,Education,1
+L0045,53,38230,35592,796,59,21.09,60,0.64,High School,Full-time,Business,0
+L0046,41,40715,48588,558,79,19.07,36,0.7,Bachelor,Unemployed,Education,0
+L0047,60,146140,22677,682,26,13.58,60,0.6,High School,Unemployed,Business,1
+L0048,49,129017,25645,764,109,15.05,60,0.22,Doctorate,Unemployed,Home Improvement,0
+L0049,54,116431,26578,667,87,19.88,60,0.18,Doctorate,Full-time,Home Improvement,0
+L0050,44,90470,42583,556,80,7.81,60,0.43,Master,Self-employed,Medical,0
+L0051,41,72277,37705,620,175,13.46,60,0.45,Bachelor,Unemployed,Other,0
+L0052,44,25735,10994,741,60,10.44,60,0.28,High School,Part-time,Home Improvement,0
+L0053,60,86766,17418,731,222,16.4,36,0.36,Doctorate,Self-employed,Other,0
+L0054,35,92264,18082,675,92,14.69,60,0.31,Master,Part-time,Medical,0
+L0055,32,102649,31955,618,51,15.64,36,0.53,Doctorate,Self-employed,Home Improvement,0
+L0056,28,60047,39058,800,159,14.7,36,0.19,Doctorate,Full-time,Other,0
+L0057,47,84093,36807,637,17,8.68,60,0.31,Doctorate,Self-employed,Other,0
+L0058,28,123362,4984,773,167,8.18,36,0.65,Master,Self-employed,Medical,0
+L0059,36,144426,16519,584,214,7.68,36,0.08,Doctorate,Part-time,Education,1
+L0060,53,24529,38046,687,184,12.97,36,0.15,Master,Full-time,Medical,0
+L0061,26,137893,9938,590,183,21,36,0.55,Master,Part-time,Business,1
+L0062,64,73653,8267,590,209,23.08,60,0.33,High School,Unemployed,Other,0
+L0063,38,123403,20894,607,70,12.24,60,0.49,High School,Self-employed,Education,0
+L0064,35,96381,9655,695,204,18.13,60,0.58,High School,Self-employed,Medical,0
+L0065,34,36276,49317,591,119,7.64,36,0.13,High School,Full-time,Medical,0
+L0066,21,149649,16795,781,137,7.28,60,0.16,High School,Unemployed,Debt Consolidation,0
+L0067,43,103999,7796,782,190,9.94,60,0.54,Master,Unemployed,Debt Consolidation,1
+L0068,54,61431,37873,595,32,12.55,60,0.57,Master,Full-time,Education,0
+L0069,25,85972,40572,566,234,22.74,36,0.61,Master,Self-employed,Medical,0
+L0070,42,98490,12138,643,53,10.6,36,0.68,Master,Full-time,Debt Consolidation,0
+L0071,52,25259,22971,745,81,14.15,60,0.47,Bachelor,Unemployed,Home Improvement,1
+L0072,26,74129,15801,670,103,22.94,36,0.64,High School,Self-employed,Other,0
+L0073,38,80339,27269,793,192,10.08,36,0.17,High School,Unemployed,Education,0
+L0074,36,95940,24377,649,169,12.59,60,0.57,Master,Full-time,Other,0
+L0075,60,76854,16006,703,29,12.79,36,0.34,Bachelor,Part-time,Education,0
+L0076,46,137552,30458,643,201,5.15,60,0.5,High School,Self-employed,Education,0
+L0077,49,59360,31722,539,40,10.94,60,0.66,High School,Self-employed,Medical,1
+L0078,59,98386,46924,780,4,16.35,60,0.64,High School,Part-time,Debt Consolidation,0
+L0079,30,51078,37146,665,60,5.14,60,0.3,Bachelor,Self-employed,Medical,0
+L0080,64,95400,42597,709,106,13.98,60,0.56,High School,Unemployed,Other,0
+L0081,43,45642,16808,588,128,10.84,36,0.46,Master,Self-employed,Other,0
+L0082,37,90843,45327,655,239,9.33,60,0.38,Doctorate,Unemployed,Home Improvement,0
+L0083,23,102851,11102,574,112,19.7,36,0.28,Master,Unemployed,Business,1
+L0084,45,136001,36517,767,238,11.99,60,0.38,High School,Part-time,Debt Consolidation,0
+L0085,49,36418,35776,675,80,14.42,60,0.33,High School,Full-time,Education,0
+L0086,65,78949,13088,561,234,19.15,60,0.09,Master,Self-employed,Other,0
+L0087,46,101719,27866,737,194,17.95,60,0.21,High School,Full-time,Debt Consolidation,0
+L0088,49,144304,28877,553,140,20.32,36,0.14,Bachelor,Unemployed,Business,0
+L0089,36,123544,6063,812,153,6.22,60,0.56,High School,Self-employed,Home Improvement,0
+L0090,29,80969,27475,688,117,17.43,60,0.53,Master,Unemployed,Home Improvement,0
+L0091,35,135850,22522,756,74,7.19,60,0.35,High School,Part-time,Education,0
+L0092,38,77887,30504,667,86,22.5,36,0.34,Doctorate,Self-employed,Home Improvement,0
+L0093,31,101505,47105,525,206,6.48,60,0.63,Doctorate,Part-time,Business,0
+L0094,48,119790,23330,657,228,13.57,36,0.11,Doctorate,Unemployed,Business,0
+L0095,24,120041,19061,563,164,20.32,36,0.27,High School,Self-employed,Home Improvement,0
+L0096,36,86949,8210,608,44,20.26,36,0.13,High School,Self-employed,Education,0
+L0097,60,99405,19149,783,106,13,60,0.12,High School,Self-employed,Home Improvement,0
+L0098,53,86926,36886,551,85,15.58,36,0.08,Master,Part-time,Education,0
+L0099,43,43710,45190,546,3,19.71,36,0.38,High School,Unemployed,Medical,1
+L0100,31,122319,34604,702,82,13.35,60,0.16,Bachelor,Unemployed,Education,0
+L0101,48,60980,49065,528,126,18.9,60,0.19,Bachelor,Unemployed,Education,1
+L0102,40,118516,26580,749,226,9.9,60,0.51,Doctorate,Self-employed,Business,1
+L0103,53,90903,47146,785,105,9.96,60,0.36,High School,Full-time,Medical,0
+L0104,49,55446,14900,738,51,17.34,36,0.29,Doctorate,Part-time,Business,0
+L0105,26,120584,22163,708,161,11.46,60,0.18,High School,Unemployed,Home Improvement,0
+L0106,59,75324,22860,554,219,17.19,36,0.53,Doctorate,Self-employed,Medical,0
+L0107,26,120290,39511,578,201,17.73,36,0.62,Master,Part-time,Medical,1
+L0108,49,54407,24737,693,234,5.45,36,0.53,Doctorate,Part-time,Debt Consolidation,0
+L0109,28,83202,13998,807,121,8.94,60,0.28,High School,Unemployed,Medical,0
+L0110,65,46739,43005,728,21,15.16,36,0.47,Master,Part-time,Other,0
+L0111,23,41166,20020,678,126,14.56,60,0.17,Doctorate,Self-employed,Business,0
+L0112,43,63903,36984,570,68,21.35,36,0.67,Doctorate,Self-employed,Business,0
+L0113,33,56441,17188,778,105,21.36,36,0.66,Master,Full-time,Business,0
+L0114,36,86773,5931,620,149,13.4,36,0.26,Bachelor,Full-time,Medical,0
+L0115,37,61450,25377,721,223,10.69,60,0.52,Master,Full-time,Medical,0
+L0116,41,53260,24559,522,228,6.95,36,0.55,Master,Part-time,Education,0
+L0117,38,58532,44226,571,83,11.35,60,0.41,Bachelor,Full-time,Debt Consolidation,0
+L0118,53,78066,23007,699,161,14.14,36,0.35,Doctorate,Full-time,Business,0
+L0119,34,39688,46067,556,69,15.82,60,0.45,Master,Unemployed,Education,1
+L0120,33,136430,16235,690,155,10.28,60,0.35,Doctorate,Unemployed,Business,0
+L0121,49,138334,42292,570,60,6.94,36,0.37,Doctorate,Part-time,Medical,0
+L0122,58,107882,30866,583,21,11.1,36,0.1,Doctorate,Part-time,Business,0
+L0123,22,117049,35164,680,79,19.01,60,0.57,Doctorate,Unemployed,Medical,0
+L0124,22,51988,11459,731,139,13.23,36,0.23,Bachelor,Self-employed,Debt Consolidation,0
+L0125,62,111329,43061,817,2,5.38,36,0.23,Master,Self-employed,Other,0
+L0126,65,76108,35220,674,26,7.31,60,0.51,High School,Self-employed,Home Improvement,0
+L0127,37,69329,11153,566,232,6.41,60,0.53,Master,Part-time,Business,1
+L0128,54,51137,36159,547,46,6.4,60,0.58,High School,Self-employed,Medical,1
+L0129,52,63623,30525,548,0,9.93,36,0.09,Doctorate,Self-employed,Home Improvement,0
+L0130,58,71259,25669,786,11,13.9,36,0.21,High School,Full-time,Other,0
+L0131,44,66947,19732,596,233,17.11,36,0.48,Bachelor,Self-employed,Education,0
+L0132,23,121701,10560,723,200,6.89,36,0.47,High School,Self-employed,Debt Consolidation,0
+L0133,46,87951,43795,724,198,9.73,60,0.11,High School,Unemployed,Other,0
+L0134,65,106474,31515,579,231,10.92,36,0.64,Bachelor,Unemployed,Education,0
+L0135,53,26948,48632,692,163,8.96,36,0.17,High School,Self-employed,Education,0
+L0136,65,108132,39996,551,110,19.16,60,0.38,Master,Self-employed,Other,0
+L0137,23,147668,44923,562,234,16.54,36,0.14,High School,Part-time,Medical,0
+L0138,56,111516,36576,587,91,22.15,36,0.14,Bachelor,Unemployed,Education,0
+L0139,63,117002,36425,747,161,9.38,60,0.39,High School,Part-time,Education,0
+L0140,46,87506,47721,564,75,14.79,60,0.61,Bachelor,Full-time,Other,0
+L0141,32,68758,21707,662,127,6.62,36,0.59,High School,Part-time,Debt Consolidation,1
+L0142,60,52773,34996,550,225,18.93,36,0.42,Master,Self-employed,Debt Consolidation,1
+L0143,46,107405,22339,755,107,19.13,60,0.19,Bachelor,Full-time,Other,1
+L0144,46,105525,18722,569,149,7.3,36,0.31,Bachelor,Part-time,Business,0
+L0145,42,43828,43507,746,203,14.47,60,0.3,Doctorate,Self-employed,Business,0
+L0146,65,53260,40059,750,26,13.94,36,0.62,Bachelor,Self-employed,Debt Consolidation,0
+L0147,22,131075,14071,645,33,11.2,36,0.24,High School,Full-time,Debt Consolidation,0
+L0148,24,40514,8534,677,63,13,60,0.25,High School,Self-employed,Home Improvement,0
+L0149,22,112110,35058,682,59,17.72,60,0.44,Doctorate,Part-time,Home Improvement,0
+L0150,48,128615,46001,634,209,22.04,36,0.1,Bachelor,Unemployed,Other,0
