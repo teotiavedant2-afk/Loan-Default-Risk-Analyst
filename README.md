@@ -120,3 +120,15 @@ Portfolio focus: Data Analytics | Python | SQL | Dashboarding
 ---
 
 If you find an issue or have a suggestion, feel free to open a GitHub issue.
+
+
+## Additional portfolio project
+
+### Uber Trip Data Analysis
+Interactive ride-demand and fare analysis dashboard built with Python, Pandas, Plotly, Streamlit and SQL.
+
+- [Open Uber Trip Data Analysis project](Uber-Trip-Data-Analysis/README.md)
+- [Dashboard source](Uber-Trip-Data-Analysis/app.py)
+- [SQL analysis](Uber-Trip-Data-Analysis/sql/analysis.sql)
+
+The Uber project includes a synthetic demonstration CSV. Upload the linked Kaggle source dataset before reporting real-world findings.
