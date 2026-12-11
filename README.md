@@ -1,59 +1,43 @@
 # Loan Default Risk Analysis Dashboard
 
-An end-to-end, beginner-friendly credit-risk analytics project using Python, SQL and Streamlit. It explores borrower and loan characteristics, measures default patterns, and provides an interactive dashboard.
+An end-to-end portfolio project for exploring loan portfolio risk with Python, SQL and an interactive Streamlit dashboard.
 
-## Dataset
+## Run immediately (sample data included)
 
-- **Source:** Kaggle — [Loan Default Dataset by yasserh](https://www.kaggle.com/datasets/yasserh/loan-default-dataset)
-- Download `Loan_Default.csv` from Kaggle and place it at `data/Loan_Default.csv`.
-- The dataset is third-party data. Check the Kaggle page for its current licence and terms before redistribution. The raw CSV is intentionally not committed here.
-
-## Run locally
-
-1. Install Python 3.10 or later.
-2. Clone this repository:
-   ```bash
-   git clone https://github.com/teotiavedant2-afk/Loan-Default-Risk-Analyst.git
-   cd Loan-Default-Risk-Analyst
-   ```
-3. Create and activate a virtual environment (optional but recommended).
-4. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-5. Start the dashboard:
-   ```bash
-   streamlit run app.py
-   ```
-6. Upload `Loan_Default.csv` in the sidebar, or place it in `data/` and select it when prompted.
-
-## Dashboard sections
-
-- Portfolio overview: loan count, default rate, total loan amount and average loan amount (where columns are available).
-- Default patterns by loan purpose, grade, home ownership and employment type.
-- Numeric risk-factor exploration, including income, credit score, loan amount and interest rate when present.
-- Filters for available categorical fields and a downloadable filtered CSV.
-
-The app detects common column-name variants. If your Kaggle file uses different names, use the sidebar's target-column selector.
-
-## SQL
-
-`sql/analysis.sql` contains starter queries for portfolio KPIs, default rate by segment, and risk-factor summaries. Update table/column names to match your imported dataset.
-
-## Important analytical note
-
-This is an educational analysis, not a credit decision system. Historical associations do not prove causation. Do not use protected or sensitive attributes to make lending decisions. Validate data quality, class balance, fairness and model performance before any real-world use.
-
-## Repository structure
-
+```bash
+pip install -r requirements.txt
+streamlit run app.py
 ```
-.
-├── app.py
-├── sql/
-│   └── analysis.sql
-├── data/
-│   └── README.md
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
+
+The repository includes `data/Loan_Default.csv`, a **synthetic sample dataset** created for demonstration so the dashboard runs immediately after cloning. It is not real borrower information and must not be described as real Kaggle observations.
+
+## Use the Kaggle dataset
+
+For analysis on real public benchmark data, download the dataset from [Kaggle — Loan Default Dataset by yasserh](https://www.kaggle.com/datasets/yasserh/loan-default-dataset) and upload its CSV through the dashboard sidebar. The app accepts an uploaded CSV and lets you select the target column. Review Kaggle's current licence and terms before redistributing the original file.
+
+## What is included
+
+- `app.py`: interactive dashboard with portfolio KPIs, default-rate segments, filters, missing-value review and CSV export.
+- `data/Loan_Default.csv`: synthetic, reproducible sample data for an immediate demo.
+- `sql/analysis.sql`: starter SQL queries for portfolio KPIs and default segmentation.
+- `requirements.txt`: Python dependencies.
+
+## Dashboard walkthrough
+
+1. Start the app with Streamlit.
+2. Review total loans, defaults, default rate and average loan amount.
+3. Filter the portfolio by borrower/loan categories.
+4. Compare default rates by loan purpose or grade when available.
+5. Explore income, credit score, interest rate and loan amount.
+6. Inspect missing values and export the filtered records.
+
+## Suggested business questions
+
+- Which loan purposes show higher observed default rates?
+- How does default rate vary across credit-score ranges?
+- Are high debt-to-income ratios associated with higher observed defaults?
+- How do interest rates and loan sizes vary across outcomes?
+
+## Important limitations
+
+The bundled sample is synthetic and intentionally small. Its patterns are illustrative, not empirical findings. This is an educational analytics project, not a lending decision system. Correlation does not prove causation. Do not use protected or sensitive attributes to make lending decisions. Validate real data, class balance, fairness and model performance before any operational use.
