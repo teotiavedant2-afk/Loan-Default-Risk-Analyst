@@ -23,7 +23,7 @@ Requires Python 3.9 or newer.
 
 ```bash
 git clone https://github.com/teotiavedant2-afk/Loan-Default-Risk-Analyst.git
-cd Loan-Default-Risk-Analysis/Loan-Default-Risk-Analysis
+cd Loan-Default-Risk-Analysis
 python -m venv .venv
 ```
 
